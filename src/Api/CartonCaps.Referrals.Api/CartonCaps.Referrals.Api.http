@@ -1,0 +1,6 @@
+@CartonCaps.Referrals.Api_HostAddress = http://localhost:5191
+
+GET {{CartonCaps.Referrals.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

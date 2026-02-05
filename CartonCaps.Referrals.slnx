@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Api/">
+    <Project Path="src/Api/CartonCaps.Referrals.Api/CartonCaps.Referrals.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Application/">
+    <Project Path="src/Application/CartonCaps.Referrals.Application/CartonCaps.Referrals.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Domain/">
+    <Project Path="src/Domain/CartonCaps.Referrals.Domain/CartonCaps.Referrals.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="src/Infrastructure/CartonCaps.Referrals.Infrastructure/CartonCaps.Referrals.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Tests/">
+    <Project Path="src/Tests/CartonCaps.Referrals.Tests/CartonCaps.Referrals.Tests.csproj" />
+  </Folder>
+</Solution>
